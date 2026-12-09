@@ -1,4 +1,4 @@
-FROM gurobi/python:13.0.4_3.10
+FROM gurobi/python:13.0.4_3.11
 
 # Set the application directory
 WORKDIR /app
